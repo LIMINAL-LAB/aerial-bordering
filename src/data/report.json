@@ -2823,15 +2823,11 @@
           "id": "report-update-note",
           "runs": [
             {
-              "text": "*",
+              "text": "* ",
               "red": true
             },
             {
-              "text": "Updated 27 Nov 2026: revised from 33,107 to 34,023 to include 12 cases not captured in the original estimate."
-            },
-            {
-              "text": "*",
-              "red": true
+              "text": "Updated 07 Dec 2026: revised from 33,107 to 34,023 to include 12 cases not captured in the original estimate."
             }
           ]
         }

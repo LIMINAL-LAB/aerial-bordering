@@ -470,8 +470,8 @@ const MethodologyPage = () => {
             specific events in each pattern.
           </p>
           <p id="methodology-update-note" className="methodology-update-note">
-            <span className="methodology-update-mark">*</span>Updated 27 Nov 2026: revised from 33,107 to 34,023 to include 12 cases
-            not captured in the original estimate.<span className="methodology-update-mark">*</span>
+            <span className="methodology-update-mark">* </span>Updated 07 Dec 2026: revised from 33,107 to 34,023 to include 12 cases
+            not captured in the original estimate.
           </p>
         </section>
 
